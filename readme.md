@@ -46,7 +46,7 @@ mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
 Необходимо добавить путь к SDK в системные переменные, чтобы **Appium** видел эмулятор:
 
 1. Создайте системную переменную:
-    - **ANDROID_HOME**
+   **ANDROID_HOME**
       ```
       C:\Users\Имя_Пользователя\AppData\Local\Android\Sdk
       ```
@@ -81,6 +81,7 @@ mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
   (например, **Pixel 6, Android 13**).
 - Скачайте `wikipedia-alpha.apk` и разместите его по пути, указанному в  
   `BaseTest.java` (например, `D:/wiki.apk` или в корне проекта).
+- Ссылка на образ .apk https://disk.yandex.ru/d/LXVLAkkPl_kiaw
 
 ---
 
@@ -90,6 +91,8 @@ mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
    ```bash
    mvn test -DsuiteXmlFile=src/test/resources/testng-mobile.xml
    ```
+
+
 
 ---
 
@@ -107,11 +110,3 @@ mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
 - **Негативный тест**: проверка отображения пустого экрана при вводе бессмысленного запроса
 - **Очистка**: проверка работы кнопки **"X"** (очистка поиска)
 - **Навигация**: переход в раздел **Saved** через нижний Tab Bar
-
----
-
-## 📈 Особенности кода
-- **WebDriverWait**: используются явные ожидания для борьбы с *flaky* (нестабильными) тестами
-- **Banner Handling**: реализован `try-catch` для обработки всплывающего баннера **Explore**, который появляется при первом клике на поиск
-- **POM (Page Object Model)**: локаторы вынесены в отдельные классы страниц  
-  (`LoginPage`, `MainPage` и т.д.), что упрощает поддержку кода
