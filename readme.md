@@ -31,7 +31,9 @@ mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
 ```
 Наглядная демонстрация запуска тестов:
 
-https://github.com/user-attachments/assets/0d9b2775-12b7-4f4f-b542-4848f6e4ff9d
+https://github.com/user-attachments/assets/22619a5e-bc3d-444a-ac83-d4973b66c7a6
+
+
 
 
 ## 📱 Часть 2: Мобильное тестирование (Wikipedia)
@@ -97,7 +99,9 @@ https://github.com/user-attachments/assets/0d9b2775-12b7-4f4f-b542-4848f6e4ff9d
    ```
 Наглядная демонстрация запуска тестов:
 
-https://github.com/user-attachments/assets/1dd6126e-b7ba-4642-b429-63fed36ff0a8
+https://github.com/user-attachments/assets/2ae1798f-9eb4-4b53-9feb-7de036e403d3
+
+
 
 ---
 
