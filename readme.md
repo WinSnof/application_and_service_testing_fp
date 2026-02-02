@@ -29,6 +29,9 @@
 mvn clean install
 mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
 ```
+Наглядная демонстрация запуска тестов:
+https://github.com/user-attachments/assets/0d9b2775-12b7-4f4f-b542-4848f6e4ff9d
+
 
 ## 📱 Часть 2: Мобильное тестирование (Wikipedia)
 
@@ -91,8 +94,8 @@ mvn test -DsuiteXmlFile=src/test/resources/testng-web.xml
    ```bash
    mvn test -DsuiteXmlFile=src/test/resources/testng-mobile.xml
    ```
-
-
+Наглядная демонстрация запуска тестов:
+https://github.com/user-attachments/assets/1dd6126e-b7ba-4642-b429-63fed36ff0a8
 
 ---
 
